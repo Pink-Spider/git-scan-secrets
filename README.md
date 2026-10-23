@@ -1,5 +1,10 @@
 # git-scan-secrets
 
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](https://git-scm.com)
+[![gitleaks](https://img.shields.io/badge/gitleaks-scan-1F6FEB)](https://github.com/gitleaks/gitleaks)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+
 Git 저장소의 **모든 브랜치와 전체 커밋 히스토리**에서 유출된 시크릿(API 키, 토큰, 비밀번호 등)을 찾는 Bash 스크립트입니다.
 
 원격 저장소를 임시 디렉터리에 `git clone --mirror`로 받아서 검사하고, 끝나면 임시 디렉터리를 지웁니다.
